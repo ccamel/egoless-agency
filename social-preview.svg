@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+  <title id="title">Egoless Programming in the Agentic Age</title>
+  <desc id="desc">A manifesto for collective intelligence over individual ego.</desc>
+  <rect width="1200" height="630" fill="#f5f2eb"/>
+  <g fill="#111111">
+    <text x="72" y="82" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="3">EGOLESS.AGENCY</text>
+    <text x="1128" y="82" text-anchor="end" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="2">A MANIFESTO / 01—10</text>
+    <path d="M72 110H1128" stroke="#111111" stroke-width="3"/>
+    <text x="72" y="188" font-family="Georgia, serif" font-size="36" font-style="italic">On programming in the agentic age</text>
+    <text x="68" y="330" font-family="Georgia, serif" font-size="130" font-weight="700" letter-spacing="-7">Egoless</text>
+    <text x="68" y="452" font-family="Georgia, serif" font-size="112" font-weight="700" letter-spacing="-6">Programming<tspan fill="#b63825">.</tspan></text>
+    <path d="M72 490H1128" stroke="#111111" stroke-width="9"/>
+    <text x="72" y="548" font-family="Arial, sans-serif" font-size="25" font-weight="700" letter-spacing="2">COLLECTIVE INTELLIGENCE OVER INDIVIDUAL EGO</text>
+    <text x="1128" y="548" text-anchor="end" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="1">OPEN TO CHALLENGE</text>
+  </g>
+</svg>
